@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+/* Memastikan kanvas PDF react-pdf tampil rapi & responsif */
+.react-pdf__Page__canvas {
+  display: block;
+  width: 100% !important;
+  height: auto !important;
+  border-radius: 0.75rem;
+}

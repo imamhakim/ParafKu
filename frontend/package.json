@@ -1,0 +1,30 @@
+{
+  "name": "parafku-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "lucide-react": "^1.0.0",
+    "next": "^16.5.2",
+    "pdfjs-dist": "6.5.438",
+    "prop-types": "^15.8.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-pdf": "^11.1.0",
+    "react-signature-canvas": "^1.1.0-alpha.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/react-signature-canvas": "^1.0.7",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0"
+  }
+}
